@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', regular;
+}
+
+body{
+    display: flex;
+    align-items: center;    
+    justify-content: center;
+    background-color: #DCE2E7;
+    height: 100vh;
+}
+
+#container {
+    background-color: white;
+    height: 80%;
+    width: 70%;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    transition: all 0.5s ease;
+}
+
+#container:hover {
+    transition: all 0.5s ease;
+    box-shadow: 20px 20px 10px rgba(0, 0, 0, 0.5);
+    height: 81%;
+    width: 71%;
+    
+    
+}
+
+#container h3 {
+    font-size: 40px;
+    color: #2F4F4F;
+    margin-bottom: 20px;
+    border-bottom: #2F4F4F 2px solid;
+}
+
+.dados-usuario {
+
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    background-color: #DCE2E7;
+    height: 10%;
+    width: 70%;
+    border-radius: 20px;
+}
+
+.input-usuario {
+
+    width: 90%;
+    font-size: 16px;
+    border: none;
+    background-color: transparent;
+    margin-left: 15px;
+}
+
+.input-usuario:focus {
+    outline: none;
+    background-color: transparent;
+}
+
+.input-usuario:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px #DCE2E7 inset !important;
+    box-shadow: 0 0 0 1000px #DCE2E7 inset !important;
+    -webkit-text-fill-color: #000 !important;
+}
+
+
+.input-usuario::selection {
+    background: #3369bf;
+    color: white;
+}
+
+#senha-usuario{
+
+    width: 90%;
+    font-size: 16px;
+    border: none;
+    background-color: transparent;
+    margin-left: 15px;
+}
+
+#senha-usuario:focus {
+    outline: none;
+    background-color: transparent;
+}
+
+#senha-usuario:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px #DCE2E7 inset !important;
+    box-shadow: 0 0 0 1000px #DCE2E7 inset !important;
+    -webkit-text-fill-color: #000 !important;
+}
+
+#senha-usuario::selection {
+    background: #3369bf;
+    color: white;
+}
+
+#botoes {
+
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 45%;
+    margin-top: 20px;
+}
+
+#botoes #avancar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #2F4F4F;
+    width: 25%;
+    height: 180%;
+    border-radius: 30px;;
+
+}
+
+#botoes #voltar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #A4243B;
+    width: 25%;
+    height: 180%;
+    border-radius: 30px;;
+
+}
