@@ -29,3 +29,13 @@ const nomeInput = document.querySelectorAll('.input-usuario')[0];
 nomeInput.addEventListener('input', function(e) {
     this.value = this.value.replace(/[0-9]/g, '');
 });
+
+document.addEventListener('DOMContentLoaded', function() {
+
+    const numeroInput = document.querySelector('input[placeholder^="Numero"]');
+    if (numeroInput) {
+        numeroInput.addEventListener('input', function(e) {
+            this.value = this.value.replace(/\D/g, '');
+        });
+    }
+});

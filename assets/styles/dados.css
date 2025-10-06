@@ -123,8 +123,9 @@ body{
     align-items: center;
     background-color: #2F4F4F;
     width: 25%;
-    height: 180%;
-    border-radius: 30px;;
+    height: 220%;
+    border-radius: 30px;
+    transition: all 0.5s ease;
 
 }
 
@@ -134,7 +135,19 @@ body{
     align-items: center;
     background-color: #A4243B;
     width: 25%;
-    height: 180%;
-    border-radius: 30px;;
+    height: 220%;
+    border-radius: 30px;
+    transition: all 0.5s ease;
 
+}
+
+#botoes #avancar:hover {
+    transition: all 0.5s ease;
+    background-color: rgb(24, 26, 37);
+}
+
+#botoes #voltar:hover {
+    transition: all 0.5s ease;
+    background-color: #791c2d;
+    
 }

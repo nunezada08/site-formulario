@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>dados-2</title>
     <link rel="stylesheet" href="../assets/styles/dados.css">
+    <script src="../assets/scripts/dados.js"></script>
 </head>
 <body>
 
@@ -12,13 +13,13 @@
         <h3>Dados pessoais</h3>
 
         <div class="dados-usuario">
-            <input class="input-usuario" type="number" placeholder="RG (00.000.000-0)">
+            <input class="input-usuario" type="text" inputmode="numeric" pattern="\d*" maxlength="11" placeholder="RG (ex: 12309845687)">
         </div>
         <div class="dados-usuario">
             <input class="input-usuario" type="text" placeholder="Endereço ( Rua, 123. Bairro. Cidade. Estado)">
         </div>
         <div class="dados-usuario">
-            <input class="input-usuario" type="number" placeholder="CEP (00000-000)">
+            <input class="input-usuario" type="text" inputmode="numeric" pattern="\d*" maxlength="9" placeholder="CEP (00000-000)">
         </div>
 
         <div id="botoes">
@@ -32,7 +33,6 @@
         </div>
 
         
-
     </section>
     
 </body>
